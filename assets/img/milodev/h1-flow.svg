@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="630" viewBox="0 0 520 630" role="img">
+<title>Claude 전환 후 PR 한 건의 흐름</title>
+<style>
+text{font-family:"Apple SD Gothic Neo",sans-serif;fill:#193747;font-weight:650;font-size:23px}
+.sub{fill:#006966;font-size:21px;font-weight:500}
+.title{font-size:26px}
+.bg{fill:#f4f9fa}.box{fill:#fff;stroke:#9ac4c6}.hi{fill:#d5f3ee;stroke:#33938e}
+path{fill:none;stroke:#298887;stroke-width:3;stroke-linejoin:round}
+@media(prefers-color-scheme:dark){text{fill:#f4faff}.sub{fill:#72e0cd}.bg{fill:#112634}.box{fill:#183443;stroke:#54888e}.hi{fill:#164441;stroke:#72e0cd}path{stroke:#72e0cd}}
+</style>
+<rect class="bg" width="520" height="630" rx="20"/><rect x="23" y="23" width="6" height="30" rx="3" fill="#319c9e"/>
+<text x="42" y="48" class="title">Claude 전환 후 PR 한 건의 흐름</text><rect x="24" y="78" width="472" height="82" rx="12" class="box"/><text text-anchor="middle" x="260.0" y="112">아이디어에서 TASK까지</text><text text-anchor="middle" class="sub" x="260.0" y="140">GPT로 PRD와 SPEC 작성</text><path d="M260 160 v24 m-7 -8 l7 8 7 -8"/><rect x="24" y="188" width="472" height="82" rx="12" class="hi"/><text text-anchor="middle" x="260.0" y="222">ai-run  ·  Claude Sonnet</text><text text-anchor="middle" class="sub" x="260.0" y="250">TASK를 읽고 diff와 PR 본문 생성</text><path d="M260 270 v24 m-7 -8 l7 8 7 -8"/><rect x="24" y="298" width="472" height="82" rx="12" class="box"/><text text-anchor="middle" x="260.0" y="332">ai-gatekeeper</text><text text-anchor="middle" class="sub" x="260.0" y="360">검증을 통과한 경우에만 다음 단계로</text><path d="M260 380 v24 m-7 -8 l7 8 7 -8"/><rect x="24" y="408" width="472" height="82" rx="12" class="box"/><text text-anchor="middle" x="260.0" y="442">ai-pr</text><text text-anchor="middle" class="sub" x="260.0" y="470">브랜치 생성, 커밋, PR 등록</text><path d="M260 490 v24 m-7 -8 l7 8 7 -8"/><rect x="24" y="518" width="472" height="82" rx="12" class="box"/><text text-anchor="middle" x="260.0" y="552">ai-review</text><text text-anchor="middle" class="sub" x="260.0" y="580">PR의 diff와 체크런 결과로 리뷰 작성</text></svg>

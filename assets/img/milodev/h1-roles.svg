@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="566" viewBox="0 0 520 566" role="img">
+<title>GPT가 만든 결과를 쓰는 곳</title>
+<style>
+text{font-family:"Apple SD Gothic Neo",sans-serif;fill:#193747;font-weight:650;font-size:23px}
+.sub{fill:#006966;font-size:21px;font-weight:500}
+.title{font-size:26px}
+.bg{fill:#f4f9fa}.box{fill:#fff;stroke:#9ac4c6}.hi{fill:#d5f3ee;stroke:#33938e}
+path{fill:none;stroke:#298887;stroke-width:3;stroke-linejoin:round}
+@media(prefers-color-scheme:dark){text{fill:#f4faff}.sub{fill:#72e0cd}.bg{fill:#112634}.box{fill:#183443;stroke:#54888e}.hi{fill:#164441;stroke:#72e0cd}path{stroke:#72e0cd}}
+</style>
+<rect class="bg" width="520" height="566" rx="20"/><rect x="23" y="23" width="6" height="30" rx="3" fill="#319c9e"/>
+<text x="42" y="48" class="title">GPT가 만든 결과를 쓰는 곳</text><rect x="24" y="78" width="472" height="82" rx="12" class="box"/><text text-anchor="middle" x="260.0" y="112">ai-bundle</text><text text-anchor="middle" class="sub" x="260.0" y="140">프롬프트 묶기</text><path d="M260 160 v26 m-7 -8 l7 8 7 -8"/><rect x="24" y="190" width="472" height="82" rx="12" class="hi"/><text text-anchor="middle" x="260.0" y="224">ai-run  ·  GPT-5.2</text><text text-anchor="middle" class="sub" x="260.0" y="252">diff와 PR 본문 생성</text><path d="M54 272 V509"/><path d="M54 329 h33 m-8 -7 l8 7 -8 7"/><rect x="92" y="288" width="404" height="82" rx="12" class="box"/><text text-anchor="middle" x="294.0" y="322">ai-gatekeeper</text><text text-anchor="middle" class="sub" x="294.0" y="350">패치 적용 가능 여부와 코드 검사</text><path d="M54 419 h33 m-8 -7 l8 7 -8 7"/><rect x="92" y="378" width="404" height="82" rx="12" class="box"/><text text-anchor="middle" x="294.0" y="412">ai-pr</text><text text-anchor="middle" class="sub" x="294.0" y="440">브랜치 생성과 PR 등록</text><path d="M54 509 h33 m-8 -7 l8 7 -8 7"/><rect x="92" y="468" width="404" height="82" rx="12" class="box"/><text text-anchor="middle" x="294.0" y="502">ai-review</text><text text-anchor="middle" class="sub" x="294.0" y="530">PR에 올라간 diff 검토</text></svg>
