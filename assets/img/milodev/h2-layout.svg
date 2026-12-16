@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="484" viewBox="0 0 520 484" role="img">
+<title>8개를 머지하고 열어 본 화면</title>
+<style>
+text{font-family:"Apple SD Gothic Neo",sans-serif;fill:#193747;font-weight:650;font-size:23px}
+.sub{fill:#006966;font-size:21px;font-weight:500}
+.title{font-size:26px}
+.bg{fill:#f4f9fa}.box{fill:#fff;stroke:#9ac4c6}.hi{fill:#d5f3ee;stroke:#33938e}
+path{fill:none;stroke:#298887;stroke-width:3;stroke-linejoin:round}
+@media(prefers-color-scheme:dark){text{fill:#f4faff}.sub{fill:#72e0cd}.bg{fill:#112634}.box{fill:#183443;stroke:#54888e}.hi{fill:#164441;stroke:#72e0cd}path{stroke:#72e0cd}}
+</style>
+<rect class="bg" width="520" height="484" rx="20"/><rect x="23" y="23" width="6" height="30" rx="3" fill="#319c9e"/>
+<text x="42" y="48" class="title">8개를 머지하고 열어 본 화면</text><rect x="29" y="78" width="48" height="42" rx="9" class="hi"/><path d="M41 98 l8 8 16 -16"/><rect x="88" y="78" width="48" height="42" rx="9" class="hi"/><path d="M100 98 l8 8 16 -16"/><rect x="147" y="78" width="48" height="42" rx="9" class="hi"/><path d="M159 98 l8 8 16 -16"/><rect x="206" y="78" width="48" height="42" rx="9" class="hi"/><path d="M218 98 l8 8 16 -16"/><rect x="265" y="78" width="48" height="42" rx="9" class="hi"/><path d="M277 98 l8 8 16 -16"/><rect x="324" y="78" width="48" height="42" rx="9" class="hi"/><path d="M336 98 l8 8 16 -16"/><rect x="383" y="78" width="48" height="42" rx="9" class="hi"/><path d="M395 98 l8 8 16 -16"/><rect x="442" y="78" width="48" height="42" rx="9" class="hi"/><path d="M454 98 l8 8 16 -16"/><text x="260" y="152" class="sub" text-anchor="middle">Work Packet   8 / 8   머지 완료</text><rect x="27" y="182" width="466" height="268" rx="15" class="box"/><rect class="hi" x="47" y="202" rx="8" width="426" height="53"/><text x="70" y="237" class="" text-anchor="start">메뉴</text><rect x="291" y="225" width="39" height="7" rx="3" fill="#579b9f"/><rect x="351" y="225" width="39" height="7" rx="3" fill="#579b9f"/><rect x="411" y="225" width="39" height="7" rx="3" fill="#579b9f"/><rect class="hi" x="47" y="267" rx="8" width="426" height="53"/><text x="70" y="302" class="" text-anchor="start">메뉴</text><rect x="291" y="290" width="39" height="7" rx="3" fill="#579b9f"/><rect x="351" y="290" width="39" height="7" rx="3" fill="#579b9f"/><rect x="411" y="290" width="39" height="7" rx="3" fill="#579b9f"/><text x="260" y="387" class="title" text-anchor="middle">Coming soon...</text></svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720" role="img">
+<title>두 가지 출발점, 하나의 개발 흐름</title>
+<style>
+text{font-family:"Apple SD Gothic Neo",sans-serif;fill:#193747;font-weight:650;font-size:23px}
+.sub{fill:#006966;font-size:21px;font-weight:500}
+.title{font-size:26px}
+.bg{fill:#f4f9fa}.box{fill:#fff;stroke:#9ac4c6}.hi{fill:#d5f3ee;stroke:#33938e}
+path{fill:none;stroke:#298887;stroke-width:3;stroke-linejoin:round}
+@media(prefers-color-scheme:dark){text{fill:#f4faff}.sub{fill:#72e0cd}.bg{fill:#112634}.box{fill:#183443;stroke:#54888e}.hi{fill:#164441;stroke:#72e0cd}path{stroke:#72e0cd}}
+</style>
+<rect class="bg" width="520" height="720" rx="20"/><rect x="23" y="23" width="6" height="30" rx="3" fill="#319c9e"/>
+<text x="42" y="48" class="title">두 가지 출발점, 하나의 개발 흐름</text><rect x="20" y="82" width="228" height="82" rx="12" class="box"/><text text-anchor="middle" x="134.0" y="116">Scout</text><text text-anchor="middle" class="sub" x="134.0" y="144">뉴스에서 아이디어</text><rect x="272" y="82" width="228" height="82" rx="12" class="box"/><text text-anchor="middle" x="386.0" y="116">Planning</text><text text-anchor="middle" class="sub" x="386.0" y="144">내 아이디어로 대화</text><path d="M134 164 V212 H386 V164"/><text x="178" y="195" class="sub" text-anchor="middle">승인</text><text x="430" y="195" class="sub" text-anchor="middle">PRD</text><path d="M260 212 v30 m-7 -8 l7 8 7 -8"/><rect x="24" y="246" width="472" height="82" rx="12" class="hi"/><text text-anchor="middle" x="260.0" y="280">Spec  ·  GPT-5.2</text><text text-anchor="middle" class="sub" x="260.0" y="308">기획을 Work Packet으로 나누기</text><path d="M260 328 v28 m-7 -8 l7 8 7 -8"/><rect x="24" y="360" width="472" height="82" rx="12" class="box"/><text text-anchor="middle" x="260.0" y="394">Scaffold</text><text text-anchor="middle" class="sub" x="260.0" y="422">Next.js와 공통 UI 준비</text><path d="M260 442 v28 m-7 -8 l7 8 7 -8"/><rect x="24" y="474" width="472" height="82" rx="12" class="box"/><text text-anchor="middle" x="260.0" y="508">Coding</text><text text-anchor="middle" class="sub" x="260.0" y="536">Aider로 시도 후 실패 시 Claude Code</text><path d="M260 556 v28 m-7 -8 l7 8 7 -8"/><rect x="24" y="588" width="472" height="82" rx="12" class="box"/><text text-anchor="middle" x="260.0" y="622">검증 → 머지</text><text text-anchor="middle" class="sub" x="260.0" y="650">패킷 단위로 결과 확인</text></svg>

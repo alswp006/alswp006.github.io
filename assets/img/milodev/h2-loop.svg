@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="618" viewBox="0 0 520 618" role="img">
+<title>패킷 하나를 검증하는 과정</title>
+<style>
+text{font-family:"Apple SD Gothic Neo",sans-serif;fill:#193747;font-weight:650;font-size:23px}
+.sub{fill:#006966;font-size:21px;font-weight:500}
+.title{font-size:26px}
+.bg{fill:#f4f9fa}.box{fill:#fff;stroke:#9ac4c6}.hi{fill:#d5f3ee;stroke:#33938e}
+path{fill:none;stroke:#298887;stroke-width:3;stroke-linejoin:round}
+@media(prefers-color-scheme:dark){text{fill:#f4faff}.sub{fill:#72e0cd}.bg{fill:#112634}.box{fill:#183443;stroke:#54888e}.hi{fill:#164441;stroke:#72e0cd}path{stroke:#72e0cd}}
+</style>
+<rect class="bg" width="520" height="618" rx="20"/><rect x="23" y="23" width="6" height="30" rx="3" fill="#319c9e"/>
+<text x="42" y="48" class="title">패킷 하나를 검증하는 과정</text><rect x="22" y="81" width="476" height="82" rx="12" class="hi"/><text text-anchor="middle" x="260.0" y="115">Spec Agent</text><text text-anchor="middle" class="sub" x="260.0" y="143">Vitest 테스트 작성  ·  이후 읽기 전용</text><path d="M180 163 v37 m-7 -8 l7 8 7 -8"/><rect x="22" y="204" width="316" height="82" rx="12" class="box"/><text text-anchor="middle" x="180.0" y="238">코딩 에이전트</text><text text-anchor="middle" class="sub" x="180.0" y="266">구현 코드 작성 또는 수정</text><path d="M180 286 v40 m-7 -8 l7 8 7 -8"/><rect x="22" y="330" width="316" height="82" rx="12" class="box"/><text text-anchor="middle" x="180.0" y="364">pnpm test</text><text text-anchor="middle" class="sub" x="180.0" y="392">패킷별 요구사항 확인</text><path d="M338 371 H466 V245 H342 m9 -7 l-9 7 9 7"/><text x="398" y="278" class="sub" text-anchor="middle">실패</text><text x="398" y="310" class="sub" text-anchor="middle">오류 전달</text><text x="398" y="342" class="sub" text-anchor="middle">최대 3회</text><path d="M180 412 v67 m-7 -8 l7 8 7 -8"/><text x="224" y="453" class="sub" text-anchor="middle">통과</text><rect x="22" y="483" width="316" height="82" rx="12" class="hi"/><text text-anchor="middle" x="180.0" y="517">머지</text><text text-anchor="middle" class="sub" x="180.0" y="545">검증한 변경 반영</text><text x="260" y="596" class="sub" text-anchor="middle">재시도 중에도 같은 테스트로 검증합니다.</text></svg>
