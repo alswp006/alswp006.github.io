@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="396" viewBox="0 0 520 396" role="img">
+<title>패킷 비용 비교  ·  달러</title>
+<style>
+text{font-family:"Apple SD Gothic Neo",sans-serif;fill:#193747;font-weight:650;font-size:23px}
+.sub{fill:#006966;font-size:21px;font-weight:500}
+.title{font-size:26px}
+.bg{fill:#f4f9fa}.box{fill:#fff;stroke:#9ac4c6}.hi{fill:#d5f3ee;stroke:#33938e}
+path{fill:none;stroke:#298887;stroke-width:3;stroke-linejoin:round}
+@media(prefers-color-scheme:dark){text{fill:#f4faff}.sub{fill:#72e0cd}.bg{fill:#112634}.box{fill:#183443;stroke:#54888e}.hi{fill:#164441;stroke:#72e0cd}path{stroke:#72e0cd}}
+</style>
+<rect class="bg" width="520" height="396" rx="20"/><rect x="23" y="23" width="6" height="30" rx="3" fill="#319c9e"/>
+<text x="42" y="48" class="title">패킷 비용 비교  ·  달러</text><path style="stroke-width:1;opacity:.35" d="M102 101 V358"/><text x="102" y="383" class="sub" text-anchor="middle">0</text><path style="stroke-width:1;opacity:.35" d="M202 101 V358"/><text x="202" y="383" class="sub" text-anchor="middle">1</text><path style="stroke-width:1;opacity:.35" d="M302 101 V358"/><text x="302" y="383" class="sub" text-anchor="middle">2</text><path style="stroke-width:1;opacity:.35" d="M402 101 V358"/><text x="402" y="383" class="sub" text-anchor="middle">3</text><text x="24" y="94" class="" text-anchor="start">첫 패킷  ·  0001</text><text x="25" y="132" class="sub" text-anchor="start">이전</text><rect x="102" y="110" width="258" height="26" rx="3" fill="#859bad"/><text x="371.0" y="132" class="" text-anchor="start">2.58</text><text x="25" y="177" class="sub" text-anchor="start">이후</text><rect x="102" y="155" width="13" height="26" rx="3" fill="#20ab9d"/><text x="126.0" y="177" class="" text-anchor="start">0.13</text><text x="24" y="234" class="" text-anchor="start">패킷당 평균</text><text x="25" y="272" class="sub" text-anchor="start">이전</text><rect x="102" y="250" width="250" height="26" rx="3" fill="#859bad"/><text x="363.0" y="272" class="" text-anchor="start">약 2.50</text><text x="25" y="317" class="sub" text-anchor="start">이후</text><rect x="102" y="295" width="55.6" height="26" rx="3" fill="#20ab9d"/><text x="168.60000000000002" y="317" class="" text-anchor="start">약 0.56</text></svg>

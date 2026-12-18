@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="538" viewBox="0 0 520 538" role="img">
+<title>fixLoop  ·  수정한 코드 다시 검사하기</title>
+<style>
+text{font-family:"Apple SD Gothic Neo",sans-serif;fill:#193747;font-weight:650;font-size:23px}
+.sub{fill:#006966;font-size:21px;font-weight:500}
+.title{font-size:26px}
+.bg{fill:#f4f9fa}.box{fill:#fff;stroke:#9ac4c6}.hi{fill:#d5f3ee;stroke:#33938e}
+path{fill:none;stroke:#298887;stroke-width:3;stroke-linejoin:round}
+@media(prefers-color-scheme:dark){text{fill:#f4faff}.sub{fill:#72e0cd}.bg{fill:#112634}.box{fill:#183443;stroke:#54888e}.hi{fill:#164441;stroke:#72e0cd}path{stroke:#72e0cd}}
+</style>
+<rect class="bg" width="520" height="538" rx="20"/><rect x="23" y="23" width="6" height="30" rx="3" fill="#319c9e"/>
+<text x="42" y="48" class="title">fixLoop  ·  수정한 코드 다시 검사하기</text><rect x="24" y="78" width="376" height="82" rx="12" class="hi"/><text text-anchor="middle" x="212.0" y="112">tsc  +  lint  +  테스트</text><text text-anchor="middle" class="sub" x="212.0" y="140">같은 코드에서 세 가지 검사</text><path d="M212 160 v39 m-7 -8 l7 8 7 -8"/><text x="234" y="185" class="sub" text-anchor="start">실패</text><rect x="24" y="201" width="376" height="82" rx="12" class="box"/><text text-anchor="middle" x="212.0" y="235">중단 조건 확인</text><text text-anchor="middle" class="sub" x="212.0" y="263">같은 오류 3회 또는 비용 상한</text><path d="M212 283 v39 m-7 -8 l7 8 7 -8"/><text x="234" y="308" class="sub" text-anchor="start">수정 가능</text><rect x="24" y="324" width="376" height="82" rx="12" class="hi"/><text text-anchor="middle" x="212.0" y="358">코드 수정  ·  최대 5회</text><text text-anchor="middle" class="sub" x="212.0" y="386">1~2회 Haiku  /  3~5회 Sonnet</text><path d="M400 365 H460 V119 H402 m8 -7 l-8 7 8 7"/><text x="260" y="459" class="" text-anchor="middle">모두 통과하면 수정 종료</text><text x="260" y="497" class="sub" text-anchor="middle">해결하지 못한 패킷은 실패 원인 분류</text></svg>

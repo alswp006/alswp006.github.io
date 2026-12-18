@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="760" viewBox="0 0 520 760" role="img">
+<title>AI Factory  ·  v0.9.2</title>
+<style>
+text{font-family:"Apple SD Gothic Neo",sans-serif;fill:#193747;font-weight:650;font-size:23px}
+.sub{fill:#006966;font-size:21px;font-weight:500}
+.title{font-size:26px}
+.bg{fill:#f4f9fa}.box{fill:#fff;stroke:#9ac4c6}.hi{fill:#d5f3ee;stroke:#33938e}
+path{fill:none;stroke:#298887;stroke-width:3;stroke-linejoin:round}
+@media(prefers-color-scheme:dark){text{fill:#f4faff}.sub{fill:#72e0cd}.bg{fill:#112634}.box{fill:#183443;stroke:#54888e}.hi{fill:#164441;stroke:#72e0cd}path{stroke:#72e0cd}}
+</style>
+<rect class="bg" width="520" height="760" rx="20"/><rect x="23" y="23" width="6" height="30" rx="3" fill="#319c9e"/>
+<text x="42" y="48" class="title">AI Factory  ·  v0.9.2</text><rect x="20" y="78" width="480" height="82" rx="12" class="box"/><text text-anchor="middle" x="260.0" y="112">Scout  →  Planning  →  Spec</text><text text-anchor="middle" class="sub" x="260.0" y="140">아이디어 수집부터 패킷 분할까지</text><path d="M260 160 v29 m-7 -8 l7 8 7 -8"/><rect x="20" y="192" width="480" height="82" rx="12" class="box"/><text text-anchor="middle" x="260.0" y="226">템플릿과 CLAUDE.md 준비</text><text text-anchor="middle" class="sub" x="260.0" y="254">웹은 Next.js  /  모바일은 Expo</text><path d="M260 274 v29 m-7 -8 l7 8 7 -8"/><rect x="20" y="306" width="480" height="82" rx="12" class="hi"/><text text-anchor="middle" x="260.0" y="340">Claude Code로 패킷 구현</text><text text-anchor="middle" class="sub" x="260.0" y="368">Haiku  ·  Sonnet  ·  Opus</text><path d="M260 388 v29 m-7 -8 l7 8 7 -8"/><rect x="20" y="420" width="480" height="82" rx="12" class="hi"/><text text-anchor="middle" x="260.0" y="454">검증과 수정</text><text text-anchor="middle" class="sub" x="260.0" y="482">TRUST-5  ·  fixLoop  ·  필요 시 재설계</text><path d="M260 502 v29 m-7 -8 l7 8 7 -8"/><rect x="20" y="534" width="480" height="82" rx="12" class="box"/><text text-anchor="middle" x="260.0" y="568">최종 검증과 문서 동기화</text><text text-anchor="middle" class="sub" x="260.0" y="596">README  /  CHANGELOG</text><path d="M260 616 v29 m-7 -8 l7 8 7 -8"/><rect x="20" y="648" width="480" height="82" rx="12" class="box"/><text text-anchor="middle" x="260.0" y="682">배포  →  필요 시 핫픽스</text><text text-anchor="middle" class="sub" x="260.0" y="710">웹은 Railway  /  모바일 빌드는 EAS Build</text></svg>
