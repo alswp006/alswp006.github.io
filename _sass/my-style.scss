@@ -1477,3 +1477,19 @@ pre:hover .code-copy-btn {
     font-size: 18px;
   }
 }
+
+// Tag links open one section. Keep the complete list reachable without JS.
+.tag-directory {
+  overflow-wrap: anywhere;
+
+  section {
+    scroll-margin-top: 5rem;
+    &:target h2 { color: var(--accent-color); }
+  }
+
+  > a { display: none; }
+  &:has(section:target) {
+    section:not(:target) { display: none; }
+    > a { display: inline-block; }
+  }
+}

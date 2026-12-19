@@ -97,7 +97,7 @@ list: true
 
 👉 회고글 보러 가기
 
-<a href="https://alswp006.github.io/blog/retrospect/2024-12-26-ktb-final-projrct/" target="_blank">
+<a href="https://alswp006.github.io/blog/retrospect/2024-12-26-ktb-final-project/" target="_blank">
     <img width="580" alt="Image" src="https://github.com/user-attachments/assets/02592269-7147-4abf-862d-5446af16a670" />
 </a>
 

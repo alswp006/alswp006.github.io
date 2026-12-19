@@ -1,0 +1,21 @@
+---
+layout: page
+title: 태그
+permalink: /tags/
+description: 기술과 주제별로 관련 글을 모았습니다.
+hide_description: true
+---
+<div class="tag-directory" id="all-tags">
+  {% for group in site.tags %}
+    {% assign label = group[0] %}
+    <section id="{% include components/tag-id.html name=label %}">
+      <h2>{{ label | escape }}</h2>
+      <ul>
+        {% for entry in group[1] %}
+          <li><a href="{{ entry.url | relative_url | escape }}">{{ entry.title | escape }}</a></li>
+        {% endfor %}
+      </ul>
+    </section>
+  {% endfor %}
+  <a class="no-push-state" href="#all-tags">전체 태그 보기</a>
+</div>

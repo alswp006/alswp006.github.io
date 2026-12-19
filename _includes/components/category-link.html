@@ -1,0 +1,9 @@
+{%- assign archive = site.featured_categories | where: 'slug', include.slug | first -%}
+{%- if archive == nil and include.parent -%}
+  {%- assign archive = site.pages | where: 'url', include.parent | first -%}
+{%- endif -%}
+{%- if archive and archive.url -%}
+  <a href="{{ archive.url | relative_url | escape }}">{{ include.slug | escape }}</a>
+{%- else -%}
+  <span>{{ include.slug | escape }}</span>
+{%- endif -%}

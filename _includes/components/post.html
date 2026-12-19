@@ -17,7 +17,7 @@
               카테고리:
               <ul class="category-tag-list">
                 {% for category in page.categories %}
-                <li><a href="/category/{{ category }}">{{ category }}</a></li>
+                <li>{% include components/category-link.html slug=category %}</li>
                 {% endfor %}
               </ul>
             </span>
@@ -36,7 +36,7 @@
               tag #
               <ul class="category-tag-list">
                 {% for tag in page.tags %}
-                <li><a href="/tag/{{ tag }}">{{ tag }}</a></li>
+                <li><a class="no-push-state" href="{{ '/tags/' | relative_url }}#{% include components/tag-id.html name=tag %}">{{ tag | escape }}</a></li>
                 {% endfor %}
               </ul>
             </span>

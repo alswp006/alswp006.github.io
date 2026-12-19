@@ -1,0 +1,2 @@
+{%- comment -%}Keep case, spaces and punctuation distinct for fragment links.{%- endcomment -%}
+tag-{{- include.name | url_encode | replace: '_', '_5F' | replace: '%', '_' | replace: '+', '_20' | replace: '.', '_2E' -}}
