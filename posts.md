@@ -1,8 +1,7 @@
 ---
 layout: list
-title: Posts
+title: 전체 글
 description: >
-  This is the `list` layout for showing blog posts, which shows just the title and groups them by year of publication.
-  Check out the `blog` layout for comparison.
+  백엔드와 인프라를 공부한 기록, AI 프로젝트 개발기와 회고를 연도별로 모았습니다.
 grouped: true
 ---
