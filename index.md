@@ -1,12 +1,11 @@
 ---
 layout: about
+title: 백엔드·인프라·AI 개발 기록
 image: /assets/img/me.jpg
 description: >
   김민제의 기술 블로그 — 백엔드에서 시작해 인프라, AI 엔지니어링까지. 학습 기록과 프로젝트 경험을 공유합니다.
 hide_description: true
 ---
-
-# Intro
 
 <!--author-->
 
