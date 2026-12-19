@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="525" viewBox="0 0 520 525" role="img">
+<title>한 패킷을 두 곳에서 검사하는 이유</title>
+<style>
+text{font-family:"Apple SD Gothic Neo",sans-serif;fill:#193747;font-weight:650;font-size:23px}
+.sub{fill:#006966;font-size:21px;font-weight:500}
+.title{font-size:26px}
+.bg{fill:#f4f9fa}.box{fill:#fff;stroke:#9ac4c6}.hi{fill:#d5f3ee;stroke:#33938e}
+path{fill:none;stroke:#298887;stroke-width:3;stroke-linejoin:round}
+@media(prefers-color-scheme:dark){text{fill:#f4faff}.sub{fill:#72e0cd}.bg{fill:#112634}.box{fill:#183443;stroke:#54888e}.hi{fill:#164441;stroke:#72e0cd}path{stroke:#72e0cd}}
+</style>
+<rect class="bg" width="520" height="525" rx="20"/><rect x="23" y="23" width="6" height="30" rx="3" fill="#319c9e"/>
+<text x="42" y="48" class="title">한 패킷을 두 곳에서 검사하는 이유</text><rect class="box" x="20" y="78" width="480" height="184" rx="16"/><text x="42" y="114" class="" text-anchor="start">Claude Code  ·  코딩 세션 안</text><text x="42" y="148" class="sub" text-anchor="start">방금 작성한 코드와 오류를 같이 보고 수정</text><rect class="hi" x="39" y="166" width="442" height="45" rx="9"/><text x="260" y="196" class="" text-anchor="middle">타입 체크  /  테스트  /  빌드</text><text x="260" y="243" class="sub" text-anchor="middle">수정 후 재검사 최대 3회</text><rect class="box" x="20" y="315" width="480" height="184" rx="16"/><text x="42" y="351" class="" text-anchor="start">AI Factory  ·  코딩 세션 밖</text><text x="42" y="385" class="sub" text-anchor="start">파이프라인이 직접 결과 확인</text><rect class="hi" x="39" y="403" width="442" height="45" rx="9"/><text x="260" y="433" class="" text-anchor="middle">타입 체크  /  lint  /  테스트</text><text x="260" y="480" class="sub" text-anchor="middle">fixLoop 수정 최대 5회</text><path d="M260 262 v50 m-7 -8 l7 8 7 -8"/></svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="477" viewBox="0 0 520 477" role="img">
+<title>파이프라인이 중단된 직후</title>
+<style>
+text{font-family:"Apple SD Gothic Neo",sans-serif;fill:#193747;font-weight:650;font-size:23px}
+.sub{fill:#006966;font-size:21px;font-weight:500}
+.title{font-size:26px}
+.bg{fill:#f4f9fa}.box{fill:#fff;stroke:#9ac4c6}.hi{fill:#d5f3ee;stroke:#33938e}
+path{fill:none;stroke:#298887;stroke-width:3;stroke-linejoin:round}
+@media(prefers-color-scheme:dark){text{fill:#f4faff}.sub{fill:#72e0cd}.bg{fill:#112634}.box{fill:#183443;stroke:#54888e}.hi{fill:#164441;stroke:#72e0cd}path{stroke:#72e0cd}}
+</style>
+<rect class="bg" width="520" height="477" rx="20"/><rect x="23" y="23" width="6" height="30" rx="3" fill="#319c9e"/>
+<text x="42" y="48" class="title">파이프라인이 중단된 직후</text><rect x="20" y="83" width="224" height="82" rx="12" class="box"/><text text-anchor="middle" x="132.0" y="117">대시보드</text><text text-anchor="middle" class="sub" x="132.0" y="145">실행 중</text><rect x="276" y="83" width="224" height="82" rx="12" class="hi"/><text text-anchor="middle" x="388.0" y="117">자식 프로세스</text><text text-anchor="middle" class="sub" x="388.0" y="145">크래시로 종료</text><path d="M132 165 v35 m-7 -8 l7 8 7 -8"/><path d="M388 165 v35 m-7 -8 l7 8 7 -8"/><rect x="20" y="203" width="224" height="82" rx="12" class="box"/><text text-anchor="middle" x="132.0" y="237">메모리</text><text text-anchor="middle" class="sub" x="132.0" y="265">coding...</text><rect x="276" y="203" width="224" height="82" rx="12" class="hi"/><text text-anchor="middle" x="388.0" y="237">DB 이벤트</text><text text-anchor="middle" class="sub" x="388.0" y="265">Pipeline crash</text><path d="M132 285 V309 H388 V285"/><path d="M260 309 v28 m-7 -8 l7 8 7 -8"/><rect x="35" y="339" width="450" height="82" rx="12" class="hi"/><text text-anchor="middle" x="260.0" y="373">상태 조회 API</text><text text-anchor="middle" class="sub" x="260.0" y="401">크래시 기록 확인 시 failed로 변경</text><text x="260" y="455" class="sub" text-anchor="middle">이벤트를 남기기 전 종료되면 감지 한계</text></svg>

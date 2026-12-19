@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="445" viewBox="0 0 520 445" role="img">
+<title>다음 패킷에 알려 줄 수 있는 것</title>
+<style>
+text{font-family:"Apple SD Gothic Neo",sans-serif;fill:#193747;font-weight:650;font-size:23px}
+.sub{fill:#006966;font-size:21px;font-weight:500}
+.title{font-size:26px}
+.bg{fill:#f4f9fa}.box{fill:#fff;stroke:#9ac4c6}.hi{fill:#d5f3ee;stroke:#33938e}
+path{fill:none;stroke:#298887;stroke-width:3;stroke-linejoin:round}
+@media(prefers-color-scheme:dark){text{fill:#f4faff}.sub{fill:#72e0cd}.bg{fill:#112634}.box{fill:#183443;stroke:#54888e}.hi{fill:#164441;stroke:#72e0cd}path{stroke:#72e0cd}}
+</style>
+<rect class="bg" width="520" height="445" rx="20"/><rect x="23" y="23" width="6" height="30" rx="3" fill="#319c9e"/>
+<text x="42" y="48" class="title">다음 패킷에 알려 줄 수 있는 것</text><rect x="22" y="79" width="476" height="82" rx="12" class="box"/><text text-anchor="middle" x="260.0" y="113">작업 계획  ·  Work Packet</text><text text-anchor="middle" class="sub" x="260.0" y="141">files에 적힌 경로 수집</text><path d="M260 161 v38 m-7 -8 l7 8 7 -8"/><rect x="22" y="201" width="476" height="82" rx="12" class="hi"/><text text-anchor="middle" x="260.0" y="235">코딩 전  ·  generateFileStubs()</text><text text-anchor="middle" class="sub" x="260.0" y="263">어디에 만들지  →  파일 경로와 스텁</text><path d="M260 283 v58 m-7 -8 l7 8 7 -8"/><text x="279" y="319" class="sub" text-anchor="start">구현</text><rect x="22" y="343" width="476" height="82" rx="12" class="box"/><text text-anchor="middle" x="260.0" y="377">코딩 후  ·  generatePacketContext()</text><text text-anchor="middle" class="sub" x="260.0" y="405">무엇을 만들었는지  →  export, 라우트 등</text></svg>
